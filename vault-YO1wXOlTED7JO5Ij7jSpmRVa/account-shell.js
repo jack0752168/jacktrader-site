@@ -2,8 +2,8 @@
 // decrypted data, API response, POST or other page enters this cache.
 'use strict';
 const folder = new URL('./', self.location.href);
-const cacheName = 'account-ui-' + folder.pathname + '20261230a';
-const digest = '8b394085cbe88a93ddd36c9461d1380f4eab6c3f64cb78872f9d78a9397305fb';
+const cacheName = 'account-ui-' + folder.pathname + '20261230b';
+const digest = '1d8f4aa4a25609b23b1eb176f60e152fb62ec73f128eb439f16c1bfd203c27e7';
 const key = folder.href;
 const owned = 'account-ui-' + folder.pathname;
 const fingerprint = async bytes => Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',bytes)),
